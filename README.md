@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1980-find-unique-binary-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1980-find-unique-binary-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2409-count-days-spent-together](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2409-count-days-spent-together) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2452-words-within-two-edits-of-dictionary) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1871-jump-game-vii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1872-stone-game-viii) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2463-minimum-total-distance-traveled](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2463-minimum-total-distance-traveled) |
 | [2573-find-the-string-with-lcp](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2573-find-the-string-with-lcp) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
