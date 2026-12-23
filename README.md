@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1980-find-unique-binary-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1980-find-unique-binary-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2075-decode-the-slanted-ciphertext) |
+| [2262-total-appeal-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2409-count-days-spent-together) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1872-stone-game-viii) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2463-minimum-total-distance-traveled](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2463-minimum-total-distance-traveled) |
 | [2573-find-the-string-with-lcp](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2573-find-the-string-with-lcp) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1980-find-unique-binary-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2540-minimum-common-value](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2540-minimum-common-value) |
 | [2615-sum-of-distances](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2615-sum-of-distances) |
 | [2747-count-zero-request-servers](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2747-count-zero-request-servers) |
