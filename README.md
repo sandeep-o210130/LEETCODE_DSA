@@ -458,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0396-rotate-function) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0486-predict-the-winner) |
@@ -859,4 +860,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/3934-smallest-unique-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
