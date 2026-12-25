@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1009-complement-of-base-10-integer](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1009-complement-of-base-10-integer) |
 | [1386-cinema-seat-allocation](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1140-stone-game-ii) |
@@ -688,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1306-jump-game-iii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1306-jump-game-iii) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1559-detect-cycles-in-2d-grid) |
@@ -720,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1096-brace-expansion-ii) |
 | [1306-jump-game-iii](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1345-jump-game-iv) |
