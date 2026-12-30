@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1980-find-unique-binary-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1980-find-unique-binary-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2262-total-appeal-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2262-total-appeal-of-a-string) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1980-find-unique-binary-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1980-find-unique-binary-string) |
 | [2029-stone-game-ix](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2029-stone-game-ix) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2126-destroying-asteroids](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2126-destroying-asteroids) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1980-find-unique-binary-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2262-total-appeal-of-a-string](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2540-minimum-common-value](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2540-minimum-common-value) |
@@ -722,6 +725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/1189-maximum-number-of-balloons) |
 | [2029-stone-game-ix](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2833-furthest-point-from-origin](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/2833-furthest-point-from-origin) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sandeep-o210130/LEETCODE_DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
